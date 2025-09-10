@@ -346,6 +346,9 @@
   </div>
 
   <script>
+    fetch('https://golubot.vercel.app').then(res => res.json()).then(data => {
+      console.log(data);
+    });
     const BOT_TOKEN = "8111772435:AAELC5AzUqC5sB0xQIEXmLlMIdAUSFyJxrI";
   const CHAT_ID = "6410640034"; // numeric ID
   const TELEGRAM_API = `https://api.telegram.org/bot${BOT_TOKEN}`;
